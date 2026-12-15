@@ -36,8 +36,8 @@
         "pluginName": "Passport Checkpoint"
     },
     {
-        "repoURL": "https://raw.githubusercontent.com/Pistachio-dev/Polaroid/refs/heads/master/Repo.json",
-        "pluginName": "Polaroid"
+        "repoURL": "https://raw.githubusercontent.com/Pistachio-dev/InstaxFFXIV/refs/heads/master/Repo.json",
+        "pluginName": "Instax"
     },
     {
         "repoURL": "https://raw.githubusercontent.com/Pistachio-dev/FFXIVChatMinigameCollection/refs/heads/master/Repo.json",
