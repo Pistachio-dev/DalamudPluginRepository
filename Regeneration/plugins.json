@@ -42,5 +42,9 @@
     {
         "repoURL": "https://raw.githubusercontent.com/Pistachio-dev/FFXIVChatMinigameCollection/refs/heads/master/Repo.json",
         "pluginName": "Minigamba collection"
+    },
+    {
+        "repoURL": "https://raw.githubusercontent.com/Pistachio-dev/BartenderSim/refs/heads/master/Repo.json",
+        "pluginName": "Bartender Sim"
     }
 ]
