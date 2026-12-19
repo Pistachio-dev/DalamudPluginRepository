@@ -94,7 +94,7 @@
     "DownloadLinkUpdate": "https://github.com/Pistachio-dev/Texas-Hold-em-Helper-Plugin/releases/download/0.20.0.0_release/HoldemHelper.zip",
     "LastUpdate": 1797521838,
     "InternalName": "HoldemHelper",
-    "DownloadCount": "429"
+    "DownloadCount": "430"
   },
   {
     "Author": "Pistachio Herald",
@@ -260,12 +260,12 @@
       "bartending"
     ],
     "DalamudApiLevel": 15,
-    "AssemblyVersion": "0.0.3.0",
-    "Changelog": "- Added a warning when removing an ingredient used by one or more recipes.\n- Export and import functionality for recipes and ingredients.\n- Added the option to write mix results in game chat\n- Emotes are now played on shake, completion and failure\n- Changed chop and leave sounds\n- Added new types of glasses\n-",
-    "DownloadLinkInstall": "https://github.com/Pistachio-dev/BartenderSim/releases/download/0.0.3.0_release/BartenderSim.zip",
-    "DownloadLinkUpdate": "https://github.com/Pistachio-dev/BartenderSim/releases/download/0.0.3.0_release/BartenderSim.zip",
-    "LastUpdate": 1797609883,
+    "AssemblyVersion": "0.0.4.0",
+    "Changelog": "Added the possibility to output to emote log",
+    "DownloadLinkInstall": "https://github.com/Pistachio-dev/BartenderSim/releases/download/0.0.4.0_release/BartenderSim.zip",
+    "DownloadLinkUpdate": "https://github.com/Pistachio-dev/BartenderSim/releases/download/0.0.4.0_release/BartenderSim.zip",
+    "LastUpdate": 1797695712,
     "InternalName": "BartenderSim",
-    "DownloadCount": "22"
+    "DownloadCount": "23"
   }
 ]
